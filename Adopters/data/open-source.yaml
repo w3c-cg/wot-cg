@@ -1,26 +1,36 @@
 # Open-source projects that use WoT. Field reference: Adopters/README.md
 
 - name: Eclipse Thingweb
+  description: Eclipse project with WoT implementations and tools
   kind: Implementation
   projects:
     - title: node-wot
       description: WoT framework for JavaScript and TypeScript, for browsers and backends
+      link: https://github.com/eclipse-thingweb/node-wot
     - title: dart_wot
       description: WoT framework for Dart and Flutter
+      link: https://github.com/eclipse-thingweb/dart_wot
     - title: kotlin-wot
       description: WoT framework for Kotlin
+      link: https://github.com/eclipse-thingweb/kotlin-wot
     - title: wotpy
       description: WoT runtime for Python
+      link: https://github.com/eclipse-thingweb/wotpy
     - title: Domus TDD
       description: Semantic storage for Thing Descriptions
+      link: https://github.com/eclipse-thingweb/domus-tdd-api
     - title: TD Playground
       description: Browser tool for validating and designing Thing Descriptions and Thing Models
+      link: https://github.com/eclipse-thingweb/playground
     - title: TD Code
       description: VS Code extension for Thing Descriptions and Thing Models
+      link: https://github.com/eclipse-thingweb/td-code
     - title: TD Tools
       description: Utility libraries for Thing Descriptions and Thing Models
+      link: https://github.com/eclipse-thingweb/td-tools
     - title: WAM
       description: Command-line tool for quickly starting a WoT application
+      link: https://github.com/eclipse-thingweb/wam
   sources:
     - label: thingweb.io
       link: https://thingweb.io/
@@ -31,40 +41,40 @@
   verified: 2026-12
 
 - name: Eclipse Ditto
+  description: Open-source framework for digital twins in the IoT
   kind: Built on WoT
   projects:
     - title: WoT support for digital twins
       description: Twins reference WoT Thing Models, Ditto generates Thing Descriptions for them and validates changes against the model
+      link: https://eclipse.dev/ditto/basic-wot-integration.html
   meetups: [1]
   sources:
-    - label: Ditto WoT integration docs
-      link: https://eclipse.dev/ditto/basic-wot-integration.html
     - label: W3C WoT developer tools
       link: https://www.w3.org/WoT/developers/tools
   verified: 2026-12
 
 - name: Eclipse LMOS
+  description: Open-source platform for multi-agent AI systems
   kind: Built on WoT
   projects:
     - title: Multi-agent platform
       description: AI agents and their tools are described with WoT Thing Descriptions
+      link: https://eclipse.dev/lmos/docs/multi_agent_system/agent_description/
   meetups: [25]
   sources:
-    - label: LMOS agent description docs
-      link: https://eclipse.dev/lmos/docs/multi_agent_system/agent_description/
     - label: W3C WoT developer tools
       link: https://www.w3.org/WoT/developers/tools
   verified: 2026-12
 
 - name: WebThings Gateway
+  description: Open-source gateway for monitoring and controlling buildings over the web
   kind: Built on WoT
   projects:
     - title: Smart home and building gateway
       description: Connects devices from many protocols and exposes them as Things with WoT Thing Descriptions; originally developed at Mozilla
+      link: https://github.com/WebThingsIO/gateway
   meetups: [14]
   sources:
-    - label: Repository on GitHub
-      link: https://github.com/WebThingsIO/gateway
     - label: WebThings Gateway 2.0 announcement
       link: https://webthings.io/blog/2025/12/19/webthings-gateway-2.0/
     - label: W3C WoT developer tools
@@ -72,54 +82,52 @@
   verified: 2026-12
 
 - name: HiveOT
+  description: Open-source IoT hub for securely connecting devices and services
   kind: Built on WoT
   projects:
     - title: Hive of Things Hub
       description: IoT hub that describes and connects devices with WoT Thing Descriptions
-  meetups: [26]
-  sources:
-    - label: Repository on GitHub
       link: https://github.com/hiveot/hub
+  meetups: [26]
   verified: 2026-12
 
 - name: OpenFlexure / LabThings
+  description: Open-source lab automation, from a 3D-printed microscope to its control software
   kind: Implementation
   projects:
     - title: LabThings
       description: Python framework that exposes lab instruments as Things with WoT Thing Descriptions
+      link: https://github.com/labthings
     - title: OpenFlexure Microscope
       description: Open-source, 3D-printed microscope controlled through LabThings
+      link: https://openflexure.org/
   meetups: [13]
   sources:
-    - label: LabThings on GitHub
-      link: https://github.com/labthings
-    - label: OpenFlexure
-      link: https://openflexure.org/
     - label: TPAC 2024 WoT adoption demos
       link: https://www.w3.org/2024/09/TPAC/demo-wot-summary.html
   verified: 2026-12
 
 - name: VOStack (VO-WoT)
+  description: Open-source stack for IoT virtualization and edge computing
   kind: Built on WoT
   projects:
     - title: IoT virtualization stack
       description: Wraps WoT Things in Virtual Objects that add capabilities and connect devices to edge and cloud platforms
+      link: https://gitlab.eclipse.org/eclipse/vostack/vostack
   meetups: [28]
   sources:
-    - label: Repository on Eclipse GitLab
-      link: https://gitlab.eclipse.org/eclipse/vostack/vostack
     - label: W3C WoT developer tools
       link: https://www.w3.org/WoT/developers/tools
   verified: 2026-12
 
 - name: BLAST
+  description: Visual programming tool for WoT devices, from FAU Erlangen-Nürnberg
   kind: Tool
   projects:
     - title: Block-based visual programming for WoT devices
+      link: https://github.com/wintechis/blast
   meetups: [27]
   sources:
-    - label: Repository on GitHub
-      link: https://github.com/wintechis/blast
     - label: FAU announcement, Apr 2025
       link: https://www.ti.rw.fau.de/2025/04/blast-is-now-public/
     - label: W3C WoT developer tools
@@ -127,40 +135,41 @@
   verified: 2026-12
 
 - name: Node-RED Node Generator
+  description: Tool that turns WoT Thing Descriptions into Node-RED nodes
   kind: Tool
   projects:
     - title: Node generator for Node-RED
       description: Generates Node-RED nodes from WoT Thing Descriptions; developed by Hitachi
-  sources:
-    - label: Repository on GitHub
       link: https://github.com/node-red/node-red-nodegen
+  sources:
     - label: W3C WoT developer tools
       link: https://www.w3.org/WoT/developers/tools
   verified: 2026-12
 
 - name: thingctx
+  description: Open-source tool that lets AI agents use systems through their Thing Descriptions
   kind: Built on WoT
   projects:
     - title: Agent tools from Thing Descriptions
       description: Lets AI agents drive systems directly from their WoT Thing Descriptions, without writing a server for each integration
+      link: https://github.com/thingctx/thingctx
   meetups: [35]
   sources:
-    - label: Repository on GitHub
-      link: https://github.com/thingctx/thingctx
     - label: W3C WoT developer tools
       link: https://www.w3.org/WoT/developers/tools
   verified: 2026-12
 
 - name: ERIA Project
+  description: Open-source home automation system built on WoT
   kind: Built on WoT
   projects:
     - title: go-wot
       description: WoT implementation in Go, with WoT Discovery over DNS-SD
+      link: https://github.com/project-eria/go-wot
     - title: ERIA gateways
       description: Home automation gateways, such as for KNX, Reolink cameras and Téléinfo energy meters, built on go-wot
+      link: https://github.com/project-eria
   sources:
-    - label: go-wot repository on GitHub
-      link: https://github.com/project-eria/go-wot
     - label: ERIA KNX gateway repository on GitHub
       link: https://github.com/project-eria/gateway-knx
   verified: 2026-12

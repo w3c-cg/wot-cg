@@ -22,7 +22,8 @@ const GROUP_LABELS = {
 // Lists of titled items, each shown in the popup section with the same name.
 const ITEM_LISTS = ['solutions', 'standards', 'projects', 'contributions'];
 
-const isEmbedded = window.parent !== window;
+// ?embed shows the embedded view outside an iframe too, e.g. to preview it.
+const isEmbedded = window.parent !== window || new URLSearchParams(location.search).has('embed');
 const byId = id => document.getElementById(id);
 const popup = byId('detail');
 const tooltip = byId('tip');
@@ -96,14 +97,17 @@ function toggleSection(section) {
   // inert keeps the hidden tiles out of the tab order.
   section.querySelector('.panel-body').inert = collapsed;
   hideTooltip();
-  updatePairLayout();
 }
 
-// In the side-by-side pair, a collapsed section next to an open one becomes a vertical strip.
-function updatePairLayout() {
-  const pair = [...document.querySelectorAll('.pair > .panel')];
-  const anyOpen = pair.some(s => !s.classList.contains('is-collapsed'));
-  for (const s of pair) s.classList.toggle('is-strip', anyOpen && s.classList.contains('is-collapsed'));
+// ?sections=industry,research shows only those sections (data-group names), e.g. to embed just
+// the companies. Without it, or if none of the names match, all sections are shown.
+function showOnlyRequestedSections() {
+  const requested = new URLSearchParams(location.search).get('sections')?.split(',').map(s => s.trim()) ?? [];
+  const panels = [...document.querySelectorAll('.panel')];
+  if (!panels.some(p => requested.includes(p.dataset.group))) return;
+  for (const p of panels) p.hidden = !requested.includes(p.dataset.group);
+  const pair = document.querySelector('.pair');
+  pair.hidden = [...pair.children].every(p => p.hidden);
 }
 
 function setUpSectionHeaders() {
@@ -161,9 +165,12 @@ function setUpTooltips() {
 
 // Popup
 
+// The title links to the product or project page, if there is one.
 function createItem(item) {
   const li = fromTemplate('item-template');
-  li.querySelector('.item-title').textContent = item.title;
+  const title = li.querySelector('.item-title');
+  title.textContent = item.link ? `${item.title} ↗` : item.title;
+  if (item.link) title.href = item.link;
   const desc = li.querySelector('.item-desc');
   desc.textContent = item.description ?? '';
   desc.hidden = !item.description;
@@ -231,7 +238,8 @@ function openPopup(adopter, group) {
   popup.dataset.group = group;
   byId('detail-logo').textContent = initials(tileLabel(adopter.name));
   byId('detail-name').textContent = adopter.name;
-  byId('detail-type').textContent = GROUP_LABELS[group];
+  // The one-line description, or the kind of adopter if there is none.
+  byId('detail-type').textContent = adopter.description ?? GROUP_LABELS[group];
   byId('detail-tag').textContent = adopter.kind ?? '';
   byId('detail-tag').hidden = !adopter.kind;
 
@@ -303,6 +311,7 @@ async function start() {
 
   groups.forEach((group, i) => fillSection(group, adopters[i].map(a => createTile(a, group))));
   fillSection('bindings', bindings.map(createBinding));
+  showOnlyRequestedSections();
 
   setUpSectionHeaders();
   setUpTooltips();

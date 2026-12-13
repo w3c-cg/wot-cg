@@ -1,48 +1,52 @@
 # Standard development organizations that build WoT into their specifications. Field reference: Adopters/README.md
 
 - name: OPC Foundation
+  description: Global organization for interoperability in industrial automation and the IoT, behind OPC UA
   standards:
     - title: OPC UA WoT Connectivity
       description: Onboards devices into OPC UA from their WoT Thing Descriptions
+      link: https://reference.opcfoundation.org/specs/OPC-10100-1/6
     - title: OPC UA Binding for WoT
       description: Describes OPC UA servers with WoT Thing Descriptions
+      link: https://reference.opcfoundation.org/specs/OPC-10101
   projects:
     - title: UA Edge Translator
       description: Open-source translator from proprietary protocols such as Modbus and LoRaWAN to OPC UA, configured with WoT Thing Descriptions
-  meetups: [29]
-  sources:
-    - label: OPC 10100-1 v1.02
-      link: https://reference.opcfoundation.org/specs/OPC-10100-1/6
-    - label: OPC 10101
-      link: https://reference.opcfoundation.org/specs/OPC-10101
-    - label: UA Edge Translator repository on GitHub
       link: https://github.com/OPCFoundation/UA-EdgeTranslator
+  meetups: [29]
   verified: 2026-12
 
 - name: Industrial Digital Twin Association (IDTA)
+  description: Home of the Asset Administration Shell, the standard for the industrial digital twin
   standards:
     - title: Asset Interfaces Description (AID) submodel
       description: Describes the interfaces of assets in the Asset Administration Shell; derived from the WoT Thing Description
-  sources:
-    - label: IDTA 02017 v1.1, Apr 2026
       link: https://industrialdigitaltwin.org/en/wp-content/uploads/sites/2/2026/04/IDTA-02017-1-1_Submodel_Asset-Interfaces-Description.pdf
   verified: 2026-12
 
 - name: ECHONET Consortium
+  description: Consortium promoting ECHONET Lite, the communication protocol for home appliances and housing
   standards:
     - title: ECHONET Lite Web API Guidelines
       description: Device descriptions partly based on the WoT Thing Description
-  sources:
-    - label: ECHONET Lite Web API Guidelines v1.2.0, Mar 2025
       link: https://echonet.jp/wp/wp-content/uploads/pdf/General/Standard/web_api/ECHONET_Lite_Web_API_Specs_v1.2.0.pdf
+  sources:
     - label: ECHONET activities with W3C WoT
       link: https://echonet.jp/?p=30956
   verified: 2026-12
 
 - name: Conexxus
+  description: Non-profit, member-driven technology standards organization for convenience and fuel retail
   standards:
     - title: Device standards for convenience retail
       description: WoT Thing Descriptions are used to describe device capabilities in its standards work
+    - title: Smart safe Thing Description
+      description: Vendor-neutral Thing Description for smart safes, built on the Web Thing Protocol, from the Cash Visibility Working Group
+      link: https://conexxus.org/groups/cash-visibility-working-group
+  presentations:
+    - title: "WoT CG Meetup 36: Interoperable smart safes with the Web Thing Protocol"
+      date: 2026-12
+      link: https://www.w3.org/events/meetings/37e1581b-f221-4cab-aaa9-2c6f2c49e6fc/
   sources:
     - label: Conexxus
       link: https://www.conexxus.org/
@@ -50,4 +54,6 @@
       link: https://www.w3.org/blog/2026/web-of-things-working-group-recharter-new-momentum-for-iot-interoperability/
     - label: W3C press release on WoT 1.0, Apr 2020
       link: https://www.w3.org/2020/04/pressrelease-wot-rec.html.en
+    - label: "WoT Week 2024 poster: smart safe, point of sale and blockchain"
+      link: https://github.com/w3c/wot/blob/main/PRESENTATIONS/2024-11-wot-week/Poster/2024-11-27-WoT-Conference-Poster-ConexxusArmorIgnite.pdf
   verified: 2026-12

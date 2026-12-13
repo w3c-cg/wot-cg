@@ -16,7 +16,9 @@ const FILES = {
   'open-source.yaml': { lists: ['projects'], kind: true },
   'research.yaml': { lists: ['projects', 'contributions'] },
 };
-const COMMON_FIELDS = ['name', 'meetups', 'presentations', 'sources', 'verified'];
+const COMMON_FIELDS = ['name', 'description', 'meetups', 'presentations', 'sources', 'verified'];
+// The one-line description shown under the name in the popup.
+const MAX_DESCRIPTION = 100;
 const KINDS = ['Implementation', 'Tool', 'Built on WoT'];
 const HTTP_RE = /^https?:\/\/\S+$/;
 const MONTH_RE = /^\d{4}-(0[1-9]|1[0-2])$/;
@@ -74,6 +76,12 @@ function validateEntry(entry, { lists, kind }) {
   }
 
   if (!isText(entry.name)) errors.push("'name' must be a non-empty string");
+  if ('description' in entry) {
+    if (!isText(entry.description)) errors.push("'description' must be a non-empty string");
+    else if (entry.description.length > MAX_DESCRIPTION) {
+      errors.push(`'description' must be at most ${MAX_DESCRIPTION} characters, has ${entry.description.length}`);
+    }
+  }
   // The month someone last checked the entry, shown in the popup.
   const verified = month(entry.verified);
   if (verified) errors.push(`'verified' ${verified}`);
@@ -83,7 +91,7 @@ function validateEntry(entry, { lists, kind }) {
 
   const present = lists.filter(f => f in entry);
   if (present.length === 0) errors.push(`needs ${lists.map(f => `'${f}'`).join(' or ')}`);
-  for (const field of present) checkList(entry, field, { title: text, description: text }, ['description'], errors);
+  for (const field of present) checkList(entry, field, { title: text, description: text, link: url }, ['description', 'link'], errors);
 
   if ('meetups' in entry) {
     if (!Array.isArray(entry.meetups) || entry.meetups.length === 0) {

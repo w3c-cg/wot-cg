@@ -1,60 +1,58 @@
 # Companies that use WoT. Field reference: Adopters/README.md
 
 - name: Siemens
+  description: Leading technology company focused on industry, infrastructure, mobility and healthcare
   solutions:
     - title: ONEconnectivity
       description: Formerly sayWoT!; platform for building IoT solutions with the Web of Things, used to integrate devices into Siemens software
+      link: https://www.evosoft.com/en/?p=11322
     - title: Desigo CC
       description: Building management platform; devices are integrated with WoT
+      link: https://www.siemens.com/global/en/products/buildings/building-management/desigo-cc.html
     - title: Building X
       description: Building platform; devices are onboarded and represented with the Web of Things
     - title: SENTRON
       description: Power monitoring and measuring devices that come with WoT Thing Descriptions
+      link: https://www.siemens.com/en-us/products/sentron/sentron-measuring-devices/
     - title: SIRIUS
       description: Industrial controls product line, such as contactors, motor starters and soft starters, that uses the Web of Things
+      link: https://www.siemens.com/global/en/products/automation/industrial-controls/sirius.html
   contributions:
     - title: Eclipse Thingweb
       description: Open-source WoT implementations and tools
+      link: https://thingweb.io/
     - title: Thing Model Catalog
       description: Open-source catalog of Thing Models from different manufacturers
   meetups: [6, 12, 20, 29, 30, 31, 34]
   sources:
-    - label: ONEconnectivity (formerly sayWoT!) by evosoft
-      link: https://www.evosoft.com/en/?p=11322
-    - label: Desigo CC
-      link: https://www.siemens.com/global/en/products/buildings/building-management/desigo-cc.html
-    - label: SENTRON measuring devices
-      link: https://www.siemens.com/en-us/products/sentron/sentron-measuring-devices/
-    - label: SIRIUS industrial controls
-      link: https://www.siemens.com/global/en/products/automation/industrial-controls/sirius.html
     - label: Siemens press release on IoT interoperability with Microsoft
       link: https://press.siemens.com/global/en/pressrelease/siemens-enters-collaboration-microsoft-enhance-iot-interoperability-buildings
   verified: 2026-12
 
 - name: Microsoft
+  description: Technology company creating platforms and tools powered by AI
   solutions:
     - title: Azure IoT Operations
       description: Built-in support for describing and onboarding devices with the Web of Things
+      link: https://azure.microsoft.com/en-us/products/iot-operations
   contributions:
     - title: UA Edge Translator
       description: Open-source translator from proprietary protocols to OPC UA, configured with WoT Thing Descriptions
+      link: https://github.com/opcfoundation/ua-edgetranslator
   meetups: [6, 29]
   sources:
-    - label: Azure IoT Operations
-      link: https://azure.microsoft.com/en-us/products/iot-operations
     - label: "Microsoft blog: W3C Web of Things (WoT) support in Azure IoT Operations"
       link: https://techcommunity.microsoft.com/blog/iotblog/w3c-web-of-things-wot-support-in-azure-iot-operations/4511215
     - label: "Microsoft blog: W3C Web of Things is now fully integrated in Azure IoT Operations"
       link: https://techcommunity.microsoft.com/blog/iotblog/w3c-web-of-things-is-now-fully-integrated-in-azure-iot-operations/4575276
     - label: Siemens press release on IoT interoperability with Microsoft
       link: https://press.siemens.com/global/en/pressrelease/siemens-enters-collaboration-microsoft-enhance-iot-interoperability-buildings
-    - label: UA Edge Translator repository on GitHub
-      link: https://github.com/opcfoundation/ua-edgetranslator
     - label: TPAC 2024 WoT adoption demos
       link: https://www.w3.org/2024/09/TPAC/demo-wot-summary.html
   verified: 2026-12
 
 - name: Bosch (Bosch.IO)
+  description: Leading global supplier of technology and services
   contributions:
     - title: Eclipse Ditto
       description: WoT Thing Model support in the open-source digital twin framework
@@ -65,48 +63,48 @@
   verified: 2026-12
 
 - name: Deutsche Telekom
+  description: One of the world's leading integrated telecommunications companies
   solutions:
     - title: Magenta SmartHome
       description: Smart home platform and MagentaZuhause app; WoT Thing Descriptions are used to integrate Matter devices
+      link: https://www.telekom.com/en/media/media-information/archive/magentazuhause-app-the-app-for-the-entire-home-645712
   contributions:
     - title: Eclipse LMOS
       description: Open-source multi-agent platform; agents and tools are described with WoT Thing Descriptions
+      link: https://eclipse.dev/lmos/docs/getting_started/kotlin_sdk/
     - title: kotlin-wot
       description: Kotlin implementation of WoT in Eclipse Thingweb
-  meetups: [2, 15, 25]
-  sources:
-    - label: Telekom on the MagentaZuhause app
-      link: https://www.telekom.com/en/media/media-information/archive/magentazuhause-app-the-app-for-the-entire-home-645712
-    - label: Eclipse LMOS Kotlin SDK documentation
-      link: https://eclipse.dev/lmos/docs/getting_started/kotlin_sdk/
-    - label: kotlin-wot repository on GitHub
       link: https://github.com/eclipse-thingweb/kotlin-wot
+  meetups: [2, 15, 25]
   verified: 2026-12
 
 - name: Hitachi
+  description: Technology company whose Social Innovation Business brings together IT, OT and products
   contributions:
     - title: Node-RED Node Generator
       description: Generates Node-RED nodes from WoT Thing Descriptions
-  sources:
-    - label: node-red-nodegen repository on GitHub
       link: https://github.com/node-red/node-red-nodegen
+  sources:
+    - label: "WoT Week 2024 poster: Thing Description Browser / Enhancer"
+      link: https://github.com/w3c/wot/blob/main/PRESENTATIONS/2024-11-wot-week/Poster/2024-11-27-WoT-Conference-Poster-KunihikoToumura.pdf
   verified: 2026-12
 
 - name: SICK
+  description: Leading provider of sensor intelligence for factory, logistics and process automation
   solutions:
     - title: SICK LiveConnect
       description: Sensor-to-cloud service with a Thing Description directory at the edge and onboarding of devices to Azure
     - title: SICK ConnectX
       description: Integration software that connects sensors to IT, edge and cloud systems over MQTT, OPC UA, IO-Link and CoLa; uses the Web of Things
+      link: https://www.sick.com/us/en/catalog/products/digital-services-and-software/integration-software/sick-connectx/c/g584460
   meetups: [5]
   sources:
-    - label: SICK ConnectX
-      link: https://www.sick.com/us/en/catalog/products/digital-services-and-software/integration-software/sick-connectx/c/g584460
     - label: TPAC 2024 WoT adoption demos
       link: https://www.w3.org/2024/09/TPAC/demo-wot-summary.html
   verified: 2026-12
 
 - name: Schaeffler
+  description: The Motion Technology Company, for the automotive and industrial sectors
   solutions:
     - title: Digital twins of Schaeffler products
       description: WoT is used as the data model for the APIs of the products' digital twins
@@ -117,6 +115,7 @@
   verified: 2026-12
 
 - name: Krellian
+  description: Smart building company making the built environment smarter, safer and more sustainable
   solutions:
     - title: Krellian Hub
       description: Smart building hub that unifies multi-vendor building systems through the Web of Things
@@ -125,6 +124,7 @@
   contributions:
     - title: WebThings Gateway
       description: Maintainer of the open-source WoT gateway
+      link: https://github.com/WebThingsIO/gateway
   meetups: [14]
   sources:
     - label: About Krellian
@@ -136,49 +136,48 @@
   verified: 2026-12
 
 - name: Prosys OPC
+  description: Finnish company specialising in OPC UA software and industrial connectivity
   solutions:
     - title: Prosys OPC UA Forge
       description: Industrial data platform that onboards devices from their WoT Thing Descriptions, without manual configuration
-  meetups: [34]
-  sources:
-    - label: Prosys OPC UA Forge
       link: https://prosysopc.com/products/opc-ua-forge/
+  meetups: [34]
   verified: 2026-12
 
 - name: beyonnex.io
+  description: Digital smart heating and submetering for the housing industry, part of the noventic group
   solutions:
     - title: bxInsight
       description: Smart heating and submetering platform; its devices are described by WoT Thing Models in Eclipse Ditto
+      link: https://beyonnex.io/en/products
   meetups: [1, 19]
   sources:
-    - label: beyonnex.io products
-      link: https://beyonnex.io/en/products
     - label: AWS blog on beyonnex.io's smart radiator thermostats
       link: https://aws.amazon.com/blogs/industries/boost-home-heating-efficiency-connecting-millions-of-smart-radiator-thermostats-via-aws-iot-core-for-lorawan/
   verified: 2026-12
 
 - name: Altair
+  description: Global leader in computational intelligence, now part of Siemens
   solutions:
     - title: Altair IoT Studio
       description: Devices in its AnythingDB database are described as Things based on the Web of Things
-  sources:
-    - label: Altair IoT Studio documentation
       link: https://help.altair.com/altair-iot-studio/topics/anythingdb/thing_intro.htm
   verified: 2026-12
 
 - name: Dashjoin
+  description: Open-source, cloud-native low-code development and integration platform
   solutions:
     - title: Dashjoin Low Code Platform
       description: WoT app for managing devices from their Thing Descriptions
+      link: https://dashjoin.com/
   meetups: [23]
   sources:
-    - label: Dashjoin website
-      link: https://dashjoin.com/
     - label: djapp-wot repository on GitHub
       link: https://github.com/dashjoin/djapp-wot
   verified: 2026-12
 
 - name: Grundfos
+  description: Leading global pump and water solutions company
   contributions:
     - title: ISO Industrial Data Ontology
       description: ISO standard related to the Web of Things
@@ -186,16 +185,16 @@
   verified: 2026-12
 
 - name: Seam
+  description: API platform for controlling smart locks, thermostats and access control systems
   solutions:
     - title: Seam API
       description: Unified API for IoT devices such as smart locks and thermostats, with a design inspired by the W3C Web of Things
-  meetups: [10]
-  sources:
-    - label: Seam
       link: https://www.seam.co/
+  meetups: [10]
   verified: 2026-12
 
 - name: Takenaka
+  description: One of Japan's five major general contractors in architecture, engineering and construction
   solutions:
     - title: Data platform for smart buildings
       description: WoT is used to implement its data models and APIs
@@ -206,16 +205,98 @@
       link: https://www.w3.org/2024/Talks/0419-smartcities-ka/20240419-smartcities.pdf
   verified: 2026-12
 
-- name: Bertrandt
-  solutions:
-    - title: Job opening that mentioned the Web of Things
-  verified: 2024-11
+# Bertrandt is left out for now, but still tracked: the only evidence so far is a job opening
+# that mentioned the Web of Things (last checked November 2024).
+# - name: Bertrandt
+#   solutions:
+#     - title: Job opening that mentioned the Web of Things
+#   verified: 2024-11
 
 - name: archeion
+  description: Company for product traceability and Digital Product Passports with IoT and blockchain
+  solutions:
+    - title: Archeion tracking system
+      description: Hybrid cloud tracking for Digital Product Passports; machine data is made interoperable with WoT
   contributions:
     - title: ZONIA-MC
       description: Multi-chain zero-trust oracle system for blockchain IoT applications, with the University of Bologna
-  sources:
-    - label: ZONIA-MC on NGI TrustChain
       link: https://trustchain.ngi.eu/zonia-mc/
+  sources:
+    - label: "WoT Week 2024 poster: IoT live data for Digital Product Passports"
+      link: https://github.com/w3c/wot/blob/main/PRESENTATIONS/2024-11-wot-week/Poster/2024-11-27-WoT-Conference-Poster-Archeion.pdf.pdf
   verified: 2026-12
+
+- name: ArmorSafe
+  description: Provider of smart safes for cash management in retail and restaurants
+  solutions:
+    - title: ArmorSafe smart safes
+      description: Cash-management smart safes; the whole product range implements the Conexxus Thing Description for smart safes
+  presentations:
+    - title: "WoT CG Meetup 36: Interoperable smart safes with the Web Thing Protocol"
+      date: 2026-12
+      link: https://www.w3.org/events/meetings/37e1581b-f221-4cab-aaa9-2c6f2c49e6fc/
+  sources:
+    - label: "WoT Week 2024 poster: smart safe, point of sale and blockchain"
+      link: https://github.com/w3c/wot/blob/main/PRESENTATIONS/2024-11-wot-week/Poster/2024-11-27-WoT-Conference-Poster-ConexxusArmorIgnite.pdf
+  verified: 2026-12
+
+- name: Avivatech
+  description: Software company for retail back-office systems
+  solutions:
+    - title: XpressControl
+      description: Back-office software that works with WoT smart safes, shown at NACS 2026
+  presentations:
+    - title: "WoT CG Meetup 36: Interoperable smart safes with the Web Thing Protocol"
+      date: 2026-12
+      link: https://www.w3.org/events/meetings/37e1581b-f221-4cab-aaa9-2c6f2c49e6fc/
+  verified: 2026-12
+
+- name: DNV
+  description: Independent assurance and risk management provider and maritime classification society
+  contributions:
+    - title: Maritime Linked Data
+      description: Library of WoT affordances and Thing Models, with an ontology, for maritime interoperability in ITxMaritime
+    - title: WoT Factory
+      description: Web application in which LLMs help experts build WoT affordances, Thing Models and Thing Descriptions
+  presentations:
+    - title: "TPAC 2026: Enabling interoperability in the maritime domain"
+      date: 2026-10
+      link: https://github.com/w3c/wot/blob/main/PRESENTATIONS/2026-10-tpac/Maritime-Interoperability-2026-10-DD-WoT-TPAC.pptx
+  sources:
+    - label: "TPAC 2026 presentation: Maritime Linked Data"
+      link: https://github.com/w3c/wot/blob/main/PRESENTATIONS/2026-10-tpac/20261027T161124--maritime-linked-data__itxmaritime_wot.html
+  verified: 2026-12
+
+- name: Ignite Retail Technology
+  description: Loyalty, analytics and digital engagement solutions for convenience retail
+  solutions:
+    - title: Ignite Retail Cloud
+      description: Retail platform; showed a point-of-sale integration with a WoT smart safe at WoT Week 2024
+  sources:
+    - label: "WoT Week 2024 poster: smart safe, point of sale and blockchain"
+      link: https://github.com/w3c/wot/blob/main/PRESENTATIONS/2024-11-wot-week/Poster/2024-11-27-WoT-Conference-Poster-ConexxusArmorIgnite.pdf
+  verified: 2026-12
+
+- name: Verifone
+  description: Leading global payments technology provider
+  solutions:
+    - title: Verifone Commander
+      description: Point-of-sale platform for fuel and convenience retail that works with WoT smart safes, shown at NACS 2026
+      link: https://www.verifone.com/commander/product-commander
+  presentations:
+    - title: "WoT CG Meetup 36: Interoperable smart safes with the Web Thing Protocol"
+      date: 2026-12
+      link: https://www.w3.org/events/meetings/37e1581b-f221-4cab-aaa9-2c6f2c49e6fc/
+  verified: 2026-12
+
+# Müller-BBM is left out for now as inactive, but still tracked. Evidence: their WoT Week 2024 poster
+# on cloud-based NVH data acquisition with WoT (Müller-BBM VAS GmbH).
+# - name: Müller-BBM
+#   description: Engineering company for acoustics, vibration and noise measurement
+#   solutions:
+#     - title: PAK cloud
+#       description: Cloud-based NVH data acquisition; the MicroQ instrument connects through an automatically generated WoT Thing Description
+#   sources:
+#     - label: "WoT Week 2024 poster: cloud-based distributed NVH data acquisition using WoT"
+#       link: https://github.com/w3c/wot/blob/main/PRESENTATIONS/2024-11-wot-week/Poster/2024-11-27-WoT-Conference-Poster_MartinSchlaffer_VigneshVaidyanathan.pdf
+#   verified: 2026-12

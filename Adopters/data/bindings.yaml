@@ -28,3 +28,7 @@
   link: https://w3c.github.io/wot-binding-templates/bindings/protocols/opchda/index.html
 - name: OPC A&E
   link: https://w3c.github.io/wot-binding-templates/bindings/protocols/opcae/index.html
+- name: Beckhoff ADS
+  link: https://w3c.github.io/wot-binding-templates/bindings/protocols/ads/index.html
+- name: Mitsubishi MC Protocol
+  link: https://w3c.github.io/wot-binding-templates/bindings/protocols/mcp/index.html

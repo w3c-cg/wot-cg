@@ -2,13 +2,14 @@
 # Syntax: https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/syntax-for-issue-forms
 #
 # The fields map to an entry in Adopters/data/ so a script can turn an issue into a YAML entry:
+#   Short description -> description
 #   Section       -> the data file (Industry: industry.yaml, Research: research.yaml,
 #                    Standard development organization: standard-development-organizations.yaml,
 #                    Open-source project: open-source.yaml)
 #   Products and solutions, Contributions, Standards and specifications, Projects -> solutions, contributions,
-#                    standards, projects; each line "Name: description"
-#                    becomes { title, description }
-#   Sources       -> sources; each line "Label: link" becomes { label, link } (split before "http")
+#                    standards, projects; each line "Name: description | link" becomes
+#                    { title, description, link } (the link is optional)
+#   Other sources -> sources; each line "Label: link" becomes { label, link } (split before "http")
 #   Public presentations -> a WoT CG meetup link goes to meetups: take the number from a Meetups
 #                    README link (#meetup-<n>), or find the meetup whose metadata.yaml has that
 #                    youtube_url. Any other line "Title (YYYY-MM): link" becomes a presentations
@@ -31,6 +32,15 @@ body:
     attributes:
       label: Name
       description: Your company, organization or open-source project, as it should appear on the page.
+    validations:
+      required: true
+
+  - type: input
+    id: description
+    attributes:
+      label: Short description
+      description: One line about your organization or project, shown under its name on the page. At most 100 characters.
+      placeholder: Maker of building automation devices and software
     validations:
       required: true
 
@@ -60,10 +70,10 @@ body:
     attributes:
       label: Products and solutions (companies only)
       description: |
-        Commercial products, services or platforms that use WoT. One per line, written as `Name: short description`.
+        Commercial products, services or platforms that use WoT. One per line, written as `Name: short description | link`, where the link goes to its own page (the link is optional).
       placeholder: |
-        Product9000: Gateway that onboards devices from their Thing Descriptions
-        Sensor3000: Temperature sensor that ships with a Thing Description
+        Product9000: Gateway that onboards devices from their Thing Descriptions | https://example.com/product9000
+        Sensor3000: Temperature sensor that ships with a Thing Description | https://example.com/sensor3000
     validations:
       required: false
 
@@ -72,9 +82,9 @@ body:
     attributes:
       label: Contributions (companies and research)
       description: |
-        Work you give to the WoT ecosystem, such as open-source software, ontologies or specifications. One per line, written as `Name: short description`.
+        Work you give to the WoT ecosystem, such as open-source software, ontologies or specifications. One per line, written as `Name: short description | link`, where the link goes to its own page (the link is optional).
       placeholder: |
-        Example Library: Open-source WoT library for embedded devices
+        Example Library: Open-source WoT library for embedded devices | https://github.com/example/example-library
     validations:
       required: false
 
@@ -83,9 +93,9 @@ body:
     attributes:
       label: Standards and specifications (standard development organizations only)
       description: |
-        Your standards and specifications that build on WoT. One per line, written as `Name: short description`.
+        Your standards and specifications that build on WoT. One per line, written as `Name: short description | link`, where the link goes to its own page (the link is optional).
       placeholder: |
-        Example Standard: Device descriptions based on the WoT Thing Description
+        Example Standard: Device descriptions based on the WoT Thing Description | https://example.com/standard
     validations:
       required: false
 
@@ -94,23 +104,22 @@ body:
     attributes:
       label: Projects (research and open source only)
       description: |
-        Research: named research projects, such as EU-funded projects, with their funding and years. Open source: how your project uses WoT. One per line, written as `Name: short description`.
+        Research: named research projects, such as EU-funded projects, with their funding and years. Open source: how your project uses WoT. One per line, written as `Name: short description | link`, where the link goes to its own page (the link is optional).
       placeholder: |
-        Example Project: Horizon Europe project, 2024–2027, on digital twins described with WoT Thing Models
+        Example Project: Horizon Europe project, 2024–2027, on digital twins described with WoT Thing Models | https://example.com/project
     validations:
       required: false
 
   - type: textarea
     id: sources
     attributes:
-      label: Sources
+      label: Other sources
       description: |
-        Public links that show your WoT use, such as a product page, documentation, a repository, a blog post, a paper or a press release. One per line, written as `Label: link`.
+        Other public links that show your WoT use, such as documentation, a blog post, a paper or a press release. One per line, written as `Label: link`.
       placeholder: |
-        Product9000 product page: https://example.com/product9000
-        Example Library repository: https://github.com/example/example-library
+        Blog post on our WoT gateway: https://example.com/blog/wot-gateway
     validations:
-      required: true
+      required: false
 
   - type: textarea
     id: presentations
