@@ -1,0 +1,134 @@
+# Research organizations that use WoT. Field reference: Adopters/README.md
+
+- name: Technical University of Munich
+  description: University in Munich, Germany; Professorship for Embedded Systems and Internet of Things
+  projects:
+    - title: HoloWoT
+      description: Mixed reality app for interacting with WoT devices through HoloLens headsets
+  contributions:
+    - title: WoT.Net
+      description: Open-source .NET library for consuming WoT Things, used by HoloWoT
+      link: https://github.com/tum-esi/WoT.Net
+    - title: RobWoT
+      description: Interactable digital twins for robots, connecting the CoppeliaSim robotics simulator to WoT through node-wot
+      link: https://github.com/tum-esi/RobWoT
+    - title: WoMAT
+      description: Web of Multi-Agent Things, a framework that connects multi-agent systems to physical devices through WoT
+      link: https://github.com/tum-esi/WoMAT
+  meetups: [12, 24, 33]
+  sources:
+    - label: TUM Professorship for Embedded Systems and Internet of Things, WoT research
+      link: https://www.ce.cit.tum.de/esi/forschung/interoperability-of-industrial-iot-systems/
+    - label: "WoT Week 2024 poster: HoloWoT and RoboLens"
+      link: https://github.com/w3c/wot/blob/main/PRESENTATIONS/2024-11-wot-week/Poster/2024-11-27-WoT-TUM-Binkert-Salama-Poster.pdf
+  verified: 2026-12
+
+- name: University of Bologna
+  description: University in Bologna, Italy; IoT Prism Lab
+  projects:
+    - title: ZONIA
+      description: Zero-trust oracle network that brings WoT device data to blockchains
+      link: https://www.researchgate.net/publication/384929481_ZONIA_a_Zero-Trust_Oracle_System_for_Blockchain_IoT_Applications
+    - title: ZONIA-MC
+      description: Multi-chain version of ZONIA, funded by NGI TrustChain, with archeion
+      link: https://trustchain.ngi.eu/zonia-mc/
+  contributions:
+    - title: Structural health monitoring with WoT
+      description: Large-scale IoT monitoring systems that use WoT to integrate fragmented data sources
+    - title: Digital twins from WoT systems
+      description: Frameworks that generate digital twins from running WoT systems
+  meetups: [18, 32]
+  verified: 2026-12
+
+- name: Universidad Politécnica de Madrid
+  description: Technical university in Madrid, Spain; Ontology Engineering Group
+  contributions:
+    - title: WoTDT ontology
+      description: Ontology for describing digital twins, using WoT to describe and locate their metadata
+  meetups: [16]
+  verified: 2026-12
+
+- name: University of Bremen
+  description: University in Bremen, Germany
+  projects:
+    - title: NAMIB
+      description: Network Access Makes IoT Better; delegated device authorization for constrained devices using WoT
+      link: https://www.szi.uni-bremen.de/wp-content/uploads/2020/01/namib.pdf
+  contributions:
+    - title: dart_wot
+      description: WoT framework for Dart and Flutter, for example to run WoT consumers on smartphones; part of Eclipse Thingweb
+      link: https://github.com/eclipse-thingweb/dart_wot
+  meetups: [4]
+  verified: 2026-12
+
+- name: University of St. Gallen
+  description: University in St. Gallen, Switzerland; Interactions research group
+  projects:
+    - title: IntellIoT
+      description: Horizon 2020 project, 2020–2023; web-scale agents that use devices through their WoT Thing Descriptions, and a no-code agent IDE for domain experts
+      link: https://cordis.europa.eu/project/id/957218
+  contributions:
+    - title: wot-td-java
+      description: Java library for W3C WoT Thing Descriptions
+      link: https://github.com/Interactions-HSG/wot-td-java
+  meetups: [7]
+  verified: 2026-12
+
+- name: University of Bath
+  description: University in Bath, United Kingdom
+  contributions:
+    - title: OpenFlexure Microscope
+      description: Open-source, 3D-printed microscope controlled through LabThings
+      link: https://openflexure.org/
+    - title: LabThings
+      description: Python framework that exposes lab instruments as Things with WoT Thing Descriptions
+      link: https://github.com/labthings
+  meetups: [13]
+  sources:
+    - label: TPAC 2024 WoT adoption demos
+      link: https://www.w3.org/2024/09/TPAC/demo-wot-summary.html
+  verified: 2026-12
+
+- name: FAU Erlangen-Nürnberg
+  description: University in Erlangen and Nuremberg, Germany
+  contributions:
+    - title: BLAST
+      description: Block-based visual programming for WoT devices
+      link: https://github.com/wintechis/blast
+  meetups: [27]
+  sources:
+    - label: FAU announcement, Apr 2025
+      link: https://www.ti.rw.fau.de/2025/04/blast-is-now-public/
+  verified: 2026-12
+
+- name: Fraunhofer IIS
+  description: Fraunhofer Institute for Integrated Circuits, applied research in Germany
+  contributions:
+    - title: Semantic middleware for WoT and Solid
+      description: Combines WoT Thing Descriptions with Solid data storage; deployed at Munich Airport
+  meetups: [17]
+  verified: 2026-12
+
+- name: National Technical University of Athens (NETMODE)
+  description: Network Management and Optimal Design Laboratory at NTUA, Greece
+  projects:
+    - title: NEPHELE
+      description: Horizon Europe project, 2022–2025, in which VOStack was developed
+      link: https://cordis.europa.eu/project/id/101070487
+  contributions:
+    - title: VOStack
+      description: IoT virtualization stack that wraps WoT Things in Virtual Objects; now an Eclipse project
+      link: https://gitlab.eclipse.org/eclipse/vostack/vostack
+  meetups: [28]
+  verified: 2026-12
+
+- name: University College Dublin
+  description: Public research university in Dublin, Ireland
+  contributions:
+    - title: ASTRA / MAMS
+      description: Agent programming framework with WoT support, used for LLM-driven, policy-based control of smart home devices
+  presentations:
+    - title: "TPAC 2026: Agentic-driven policy-based control of smart homes"
+      date: 2026-10
+      link: https://github.com/w3c/wot/blob/main/PRESENTATIONS/2026-10-tpac/TPAC-2026-Agentic-driven-policy-control-smart-homes.pdf
+  verified: 2026-12

@@ -1,0 +1,163 @@
+# Issue form for the WoT Adopters page (https://w3c.github.io/wot-cg/adopters/).
+# Syntax: https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/syntax-for-issue-forms
+#
+# The fields map to an entry in Adopters/data/ so a script can turn an issue into a YAML entry:
+#   Short description -> description
+#   Section       -> the data file (Industry: industry.yaml, Research: research.yaml,
+#                    Standard development organization: standard-development-organizations.yaml,
+#                    Open-source project: open-source.yaml)
+#   Products and solutions, Contributions, Standards and specifications, Projects -> solutions, contributions,
+#                    standards, projects; each line "Name: description | link" becomes
+#                    { title, description, link } (the link is optional)
+#   Other sources -> sources; each line "Label: link" becomes { label, link } (split before "http")
+#   Public presentations -> a WoT CG meetup link goes to meetups: take the number from a Meetups
+#                    README link (#meetup-<n>), or find the meetup whose metadata.yaml has that
+#                    youtube_url. Any other line "Title (YYYY-MM): link" becomes a presentations
+#                    item { title, date, link }
+# In the issue body each field appears as "### <label>" followed by the answer, or "_No response_".
+name: Become a WoT adopter
+description: Get your company, organization or project listed on the WoT Adopters page.
+title: "[Adopter]: "
+labels: ["adopter"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for using the Web of Things! Fill in this form and we will add you to the [WoT Adopters page](https://w3c.github.io/wot-cg/adopters/).
+
+        This issue is public and stays visible on GitHub. Only enter information about your organization or project that you are allowed to make public. Don't include personal data (such as names, emails or phone numbers) or confidential information.
+
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      description: Your company, organization or open-source project, as it should appear on the page.
+    validations:
+      required: true
+
+  - type: input
+    id: description
+    attributes:
+      label: Short description
+      description: One line about your organization or project, shown under its name on the page. At most 100 characters.
+      placeholder: Maker of building automation devices and software
+    validations:
+      required: true
+
+  - type: dropdown
+    id: section
+    attributes:
+      label: Section
+      description: Where you should be listed.
+      options:
+        - Industry (company)
+        - Research (university or research institute)
+        - Standard development organization
+        - Open-source project
+    validations:
+      required: true
+
+  - type: input
+    id: website
+    attributes:
+      label: Website
+      placeholder: https://
+    validations:
+      required: false
+
+  - type: textarea
+    id: solutions
+    attributes:
+      label: Products and solutions (companies only)
+      description: |
+        Commercial products, services or platforms that use WoT. One per line, written as `Name: short description | link`, where the link goes to its own page (the link is optional).
+      placeholder: |
+        Product9000: Gateway that onboards devices from their Thing Descriptions | https://example.com/product9000
+        Sensor3000: Temperature sensor that ships with a Thing Description | https://example.com/sensor3000
+    validations:
+      required: false
+
+  - type: textarea
+    id: contributions
+    attributes:
+      label: Contributions (companies and research)
+      description: |
+        Work you give to the WoT ecosystem, such as open-source software, ontologies or specifications. One per line, written as `Name: short description | link`, where the link goes to its own page (the link is optional).
+      placeholder: |
+        Example Library: Open-source WoT library for embedded devices | https://github.com/example/example-library
+    validations:
+      required: false
+
+  - type: textarea
+    id: standards
+    attributes:
+      label: Standards and specifications (standard development organizations only)
+      description: |
+        Your standards and specifications that build on WoT. One per line, written as `Name: short description | link`, where the link goes to its own page (the link is optional).
+      placeholder: |
+        Example Standard: Device descriptions based on the WoT Thing Description | https://example.com/standard
+    validations:
+      required: false
+
+  - type: textarea
+    id: projects
+    attributes:
+      label: Projects (research and open source only)
+      description: |
+        Research: named research projects, such as EU-funded projects, with their funding and years. Open source: how your project uses WoT. One per line, written as `Name: short description | link`, where the link goes to its own page (the link is optional).
+      placeholder: |
+        Example Project: Horizon Europe project, 2024–2027, on digital twins described with WoT Thing Models | https://example.com/project
+    validations:
+      required: false
+
+  - type: textarea
+    id: sources
+    attributes:
+      label: Other sources
+      description: |
+        Other public links that show your WoT use, such as documentation, a blog post, a paper or a press release. One per line, written as `Label: link`.
+      placeholder: |
+        Blog post on our WoT gateway: https://example.com/blog/wot-gateway
+    validations:
+      required: false
+
+  - type: textarea
+    id: presentations
+    attributes:
+      label: Public presentations
+      description: |
+        Public talks about your WoT use, one per line. For a WoT CG meetup, paste its YouTube recording, or its entry in the [Meetups README](https://github.com/w3c-cg/wot-cg/tree/main/Meetups) if there is no recording. For other talks, such as conference presentations or webinars, write `Title (YYYY-MM): link`.
+      placeholder: |
+        https://github.com/w3c-cg/wot-cg/tree/main/Meetups#meetup-<number>
+        Example Conference talk on our WoT gateway (2026-05): https://example.com/talk
+    validations:
+      required: false
+
+  - type: textarea
+    id: logo-color
+    attributes:
+      label: Logo (full color)
+      description: Drag an image file here, or paste a link to one. SVG, or PNG with a transparent background. Only add a logo you are allowed to share.
+    validations:
+      required: true
+
+  - type: textarea
+    id: logo-white
+    attributes:
+      label: Logo (white)
+      description: For dark backgrounds. Drag an image file here, or paste a link to one. SVG, or PNG with a transparent background.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Permission
+      description: We check your sources before listing you. A listing shows that you use the Web of Things; it isn't a certification of your products. You can ask to be removed at any time by opening an issue.
+      options:
+        - label: I am authorized to submit this on behalf of the named organization or project.
+          required: true
+        - label: The information above is accurate and doesn't include anything confidential.
+          required: true
+        - label: The WoT Community Group may show the name, logos and information above on the WoT Adopters page to list this organization or project as a WoT adopter. Ownership of the name and logo stays with the organization or project.
+          required: true
