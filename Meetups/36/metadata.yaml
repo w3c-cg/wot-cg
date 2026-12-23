@@ -1,0 +1,37 @@
+meetup: 36
+title: "From Thing Description to the Show Floor: Interoperable Smart Safes with the Web Thing Protocol"
+date: "10-12-2026"
+youtube_url: "https://youtu.be/hnYs5y2ETnM"
+w3c_event_link: "https://www.w3.org/events/meetings/37e1581b-f221-4cab-aaa9-2c6f2c49e6fc/"
+thumbnail: "WoT-CG Meetup 36.jpg"
+speakers:
+  - name: "Denis Ioan"
+    organisation: "ArmorSafe * Next Srl"
+    bio: >-
+      With over 25 years in cash-handling tech from smart safes to vending solutions, Denis bridges software, hardware, and business to turn complex challenges into reliable systems. As the owner of Next Srl in Udine, Italy, he works with partners across Europe and the US. Beyond Next Srl, Denis consults on ArmorSafe’s next-generation systems and actively shapes industry standards in the Conexxus Cash Visibility Working Group, where he recently turned group discussions into a reality by building a Web of Things solution for smart safes.
+  - name: "Pankaj Raman Mohapatra"
+    organisation: "Verifone"
+    bio: >-
+      Pankaj specializes in enterprise application development, system integration, and scalable software architecture at Verifone.
+      With hands-on experience in Java, Kotlin, APIs, and distributed systems, he focuses on building reliable solutions and improving engineering efficiency.
+      He enjoys exploring emerging technologies, solving real-world engineering challenges, and sharing knowledge with the developer community.
+
+
+presenter_slides:
+  - file: "2026-12-WoTCG-Meetup36-smartsafes-conexxus.pdf"
+intro_slides:
+  google_slides: "https://docs.google.com/presentation/d/1Ksfj5pzlSc-Zb1_0ZUpB_nJCtITGfojJmBsJUoxKp_s/edit?usp=sharing"
+  pdf: "2026-12-WoTCG-Meetup36-AguzziKorkan.pdf"
+minutes: "2026-12-10-minutes.md"
+description: >-
+  In our next meetup, we have a trio of speakers with us! Denis Ioan from ArmorSafe, Pankaj Raman Mohapatra from Verifone and Rian Maloney from Avivatech will be presenting how they have used Web of Things.
+  Smart safes are cash deposit devices used in retail. They must talk both to cloud back-office systems and to point-of-sale (POS) software on the store network. Within the Conexxus Cash Visibility Working Group, this need led to a Web of Things solution: a vendor-neutral Thing Description for smart safes, built on the Web Thing Protocol WebSocket sub-protocol, where the connection can be opened from either side.
+  The interface is now implemented across the ArmorSafe product range. At NACS 2026 in Las Vegas, Verifone (with its Commander POS) and Avivatech (with its back-office software) showed working integrations with these devices. The session shares this real-world experience and the lessons learned from the field.
+
+youtube_description: |
+  In our next meetup, we have a trio of speakers with us! Denis Ioan from ArmorSafe, Pankaj Raman Mohapatra from Verifone and Rian Maloney from Avivatech will be presenting how they have used Web of Things. Smart safes are cash deposit devices used in retail. They must talk both to cloud back-office systems and to point-of-sale (POS) software on the store network. Within the Conexxus Cash Visibility Working Group, this need led to a Web of Things solution: a vendor-neutral Thing Description for smart safes, built on the Web Thing Protocol WebSocket sub-protocol, where the connection can be opened from either side. The interface is now implemented across the ArmorSafe product range. At NACS 2026 in Las Vegas, Verifone (with its Commander POS) and Avivatech (with its back-office software) showed working integrations with these devices. The session shares this real-world experience and the lessons learned from the field.
+
+  Useful Links:
+  Presenter slides: https://github.com/w3c-cg/wot-cg/blob/main/Meetups/36/2026-12-WoTCG-Meetup36-smartsafes-conexxus.pdf
+  Intro slides: https://docs.google.com/presentation/d/1Ksfj5pzlSc-Zb1_0ZUpB_nJCtITGfojJmBsJUoxKp_s/edit?usp=sharing
+  Minutes: https://github.com/w3c-cg/wot-cg/blob/main/Meetups/36/2026-12-10-minutes.md

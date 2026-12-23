@@ -9,6 +9,18 @@ Note: Presentation files use the pattern `YEAR-MONTH-WoTCG-EVENTNAME-PRESENTERNA
 
 <table>
 <tr>
+<td width="440"><a href="https://youtu.be/hnYs5y2ETnM"><img src="./36/WoT-CG%20Meetup%2036.jpg" width="400" alt="From Thing Description to the Show Floor: Interoperable Smart Safes with the Web Thing Protocol"></a></td>
+<td><b>From Thing Description to the Show Floor: Interoperable Smart Safes with the Web Thing Protocol</b>
+<br><br>
+<b>Presenters:</b> Denis Ioan - ArmorSafe * Next Srl <details><summary>Bio</summary><br>With over 25 years in cash-handling tech from smart safes to vending solutions, Denis bridges software, hardware, and business to turn complex challenges into reliable systems. As the owner of Next Srl in Udine, Italy, he works with partners across Europe and the US. Beyond Next Srl, Denis consults on ArmorSafe’s next-generation systems and actively shapes industry standards in the Conexxus Cash Visibility Working Group, where he recently turned group discussions into a reality by building a Web of Things solution for smart safes.</details>, Pankaj Raman Mohapatra - Verifone <details><summary>Bio</summary><br>Pankaj specializes in enterprise application development, system integration, and scalable software architecture at Verifone. With hands-on experience in Java, Kotlin, APIs, and distributed systems, he focuses on building reliable solutions and improving engineering efficiency. He enjoys exploring emerging technologies, solving real-world engineering challenges, and sharing knowledge with the developer community.</details>
+<br>
+<b>Date:</b> 10 December 2026
+<br><br>
+<a href="https://youtu.be/hnYs5y2ETnM">Video</a> • <a href="./36/2026-12-WoTCG-Meetup36-smartsafes-conexxus.pdf">Presenter Slides</a> • Intro Slides: <a href="https://docs.google.com/presentation/d/1Ksfj5pzlSc-Zb1_0ZUpB_nJCtITGfojJmBsJUoxKp_s/edit?usp=sharing">Google Slides</a> | <a href="./36/2026-12-WoTCG-Meetup36-AguzziKorkan.pdf">PDF</a> • <a href="./36/2026-12-10-minutes.md">Minutes</a> • <a href="https://www.w3.org/events/meetings/37e1581b-f221-4cab-aaa9-2c6f2c49e6fc/">W3C Event Page</a>
+<br><br>
+<details><summary>Description</summary><br>In our next meetup, we have a trio of speakers with us! Denis Ioan from ArmorSafe, Pankaj Raman Mohapatra from Verifone and Rian Maloney from Avivatech will be presenting how they have used Web of Things. Smart safes are cash deposit devices used in retail. They must talk both to cloud back-office systems and to point-of-sale (POS) software on the store network. Within the Conexxus Cash Visibility Working Group, this need led to a Web of Things solution: a vendor-neutral Thing Description for smart safes, built on the Web Thing Protocol WebSocket sub-protocol, where the connection can be opened from either side. The interface is now implemented across the ArmorSafe product range. At NACS 2026 in Las Vegas, Verifone (with its Commander POS) and Avivatech (with its back-office software) showed working integrations with these devices. The session shares this real-world experience and the lessons learned from the field.</details></td>
+</tr>
+<tr>
 <td width="440"><a href="https://youtu.be/3QdxP7ydAB0"><img src="./35/WoT-CG%20Meetup%2035.jpg" width="400" alt="Agent Integrations Are Documents: Driving Systems from Thing Descriptions"></a></td>
 <td><b>Agent Integrations Are Documents: Driving Systems from Thing Descriptions</b>
 <br><br>
@@ -32,22 +44,32 @@ Note: Presentation files use the pattern `YEAR-MONTH-WoTCG-EVENTNAME-PRESENTERNA
 <br><br>
 <details><summary>Description</summary><br>In this session, Jouni Aro and Iivo Yrjölä from Prosys OPC Ltd showed how the OPC UA WoT Connectivity standard can be used to enable quick and reliable onboarding of devices to Prosys Forge. They demonstrated how manufacturer-provided Thing Descriptions let devices be set up without manual configuration, using Siemens SENTRON Energy Meters communicating over Modbus, and how vendor-specific data models can be converted to a standard Energy Consumption Management Information Model so the data becomes usable by a wider range of applications.</details></td>
 </tr>
-<tr>
-<td width="440"><a href="https://youtu.be/xMIHykB_ebg"><img src="./33/W3C_WoT_Meetup_33.png" width="400" alt="Interoperable Cyber-Physical Multi-Agent Systems Through WoT"></a></td>
-<td><b>Interoperable Cyber-Physical Multi-Agent Systems Through WoT</b>
-<br><br>
-<b>Presenter:</b> Roman Binkert - TU Munich <details><summary>Bio</summary><br>Roman Binkert is a Ph.D. candidate at the Associate Professorship of Embedded Systems and IoT at the Technical University of Munich (TUM). His research focuses on developing interoperable Cyber-Physical IoT systems by leveraging the W3C Web of Things to integrate diverse information sources and devices into the Industrial Metaverse. A central goal of his work is to ensure that complex system data is made intuitively understandable and actionable for both autonomous agents and human users.</details>
-<br>
-<b>Date:</b> 24 April 2026
-<br><br>
-<a href="https://youtu.be/xMIHykB_ebg">Video</a> • <a href="./33/2026-04-WoTCG-Meetup33-WoMaT-Binkert.pdf">Presenter Slides</a> • Intro Slides: <a href="https://docs.google.com/presentation/d/19i_sRMWO3mKbv_SeGMMOaegaxYLIgY-acfMxwdVD-Jo/edit?usp=sharing">Google Slides</a> | <a href="./33/2026-04-WoTCG-Meetup33-AguzziKorkan.pdf">PDF</a> • <a href="./33/2026-04-24-minutes.md">Minutes</a> • <a href="https://www.w3.org/events/meetings/c5855bad-fd18-45ce-973f-e0f716dd6bed/20260424T160000/">W3C Event Page</a>
-<br><br>
-<details><summary>Description</summary><br>In this session, Roman Binkert talks about Interoperable Cyber-Physical Multi-Agent Systems Through W3C Web of Things. He introduces a framework for bridging the gap between Multi-Agent Systems (MAS) and the physical world using Web of Things (WoT) standards.</details></td>
-</tr>
 </table>
 
 <details>
-<summary>Show 33 older meetup(s)</summary>
+<summary>Show 34 older meetup(s)</summary>
+
+## Meetup 33
+
+<a href="https://youtu.be/xMIHykB_ebg"><img src="./33/W3C_WoT_Meetup_33.png" width="253" align="right" alt="Interoperable Cyber-Physical Multi-Agent Systems Through WoT"></a>
+
+- Name: Interoperable Cyber-Physical Multi-Agent Systems Through WoT
+- Presenter:
+  - Roman Binkert - TU Munich
+    <details><summary>Bio</summary><br>Roman Binkert is a Ph.D. candidate at the Associate Professorship of Embedded Systems and IoT at the Technical University of Munich (TUM). His research focuses on developing interoperable Cyber-Physical IoT systems by leveraging the W3C Web of Things to integrate diverse information sources and devices into the Industrial Metaverse. A central goal of his work is to ensure that complex system data is made intuitively understandable and actionable for both autonomous agents and human users.</details>
+- Date: 24 April 2026
+- [Presenter Slides](./33/2026-04-WoTCG-Meetup33-WoMaT-Binkert.pdf)
+- Intro Slides: [Google Slides](https://docs.google.com/presentation/d/19i_sRMWO3mKbv_SeGMMOaegaxYLIgY-acfMxwdVD-Jo/edit?usp=sharing) | [PDF](./33/2026-04-WoTCG-Meetup33-AguzziKorkan.pdf)
+- [Video](https://youtu.be/xMIHykB_ebg)
+- [Minutes](./33/2026-04-24-minutes.md)
+- [W3C Event Page](https://www.w3.org/events/meetings/c5855bad-fd18-45ce-973f-e0f716dd6bed/20260424T160000/)
+
+<details>
+<summary>Description</summary>
+
+In this session, Roman Binkert talks about Interoperable Cyber-Physical Multi-Agent Systems Through W3C Web of Things. He introduces a framework for bridging the gap between Multi-Agent Systems (MAS) and the physical world using Web of Things (WoT) standards.
+
+</details>
 
 ## Meetup 32
 
