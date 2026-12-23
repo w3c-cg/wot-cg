@@ -29,11 +29,9 @@ description: >-
   The interface is now implemented across the ArmorSafe product range. At NACS 2026 in Las Vegas, Verifone (with its Commander POS) and Avivatech (with its back-office software) showed working integrations with these devices. The session shares this real-world experience and the lessons learned from the field.
 
 youtube_description: |
-  In this meetup, we have a trio of speakers with us! Denis Ioan from ArmorSafe, Pankaj Raman Mohapatra from Verifone and Rian Maloney from Avivatech presenting how they have used Web of Things.
-  Smart safes are cash deposit devices used in retail. They must talk both to cloud back-office systems and to point-of-sale (POS) software on the store network. Within the Conexxus Cash Visibility Working Group, this need led to a Web of Things solution: a vendor-neutral Thing Description for smart safes, built on the Web Thing Protocol WebSocket sub-protocol, where the connection can be opened from either side.
-  The interface is now implemented across the ArmorSafe product range. At NACS 2026 in Las Vegas, Verifone (with its Commander POS) and Avivatech (with its back-office software) showed working integrations with these devices. The session shares this real-world experience and the lessons learned from the field.
+  In our next meetup, we have a trio of speakers with us! Denis Ioan from ArmorSafe, Pankaj Raman Mohapatra from Verifone and Rian Maloney from Avivatech will be presenting how they have used Web of Things. Smart safes are cash deposit devices used in retail. They must talk both to cloud back-office systems and to point-of-sale (POS) software on the store network. Within the Conexxus Cash Visibility Working Group, this need led to a Web of Things solution: a vendor-neutral Thing Description for smart safes, built on the Web Thing Protocol WebSocket sub-protocol, where the connection can be opened from either side. The interface is now implemented across the ArmorSafe product range. At NACS 2026 in Las Vegas, Verifone (with its Commander POS) and Avivatech (with its back-office software) showed working integrations with these devices. The session shares this real-world experience and the lessons learned from the field.
 
   Useful Links:
-  Presenter slides: https://github.com/w3c-cg/wot-cg/blob/main/Meetups/35/2026-07-WoTCG-Meetup35-thingctx-sherif.pdf
+  Presenter slides: https://github.com/w3c-cg/wot-cg/blob/main/Meetups/36/2026-12-WoTCG-Meetup36-smartsafes-conexxus.pdf
   Intro slides: https://docs.google.com/presentation/d/1Ksfj5pzlSc-Zb1_0ZUpB_nJCtITGfojJmBsJUoxKp_s/edit?usp=sharing
-  Minutes: https://github.com/w3c-cg/wot-cg/blob/main/Meetups/35/2026-07-02-minutes.md
+  Minutes: https://github.com/w3c-cg/wot-cg/blob/main/Meetups/36/2026-12-10-minutes.md
